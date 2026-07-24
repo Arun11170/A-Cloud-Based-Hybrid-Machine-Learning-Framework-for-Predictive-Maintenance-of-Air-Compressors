@@ -1,0 +1,10 @@
+body{font-family:Arial;background:#f4f4f4;margin:20px}
+h1{text-align:center}
+.status{text-align:center;font-weight:bold;margin:15px}
+.cards{display:flex;gap:20px;justify-content:center;flex-wrap:wrap}
+.card{background:#fff;padding:20px;width:180px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.2);text-align:center}
+.card p{font-size:28px;font-weight:bold}
+.graph{background:#fff;width:95%;margin:20px auto;padding:20px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+table{width:95%;margin:auto;background:#fff;border-collapse:collapse}
+th{background:#1976d2;color:#fff;padding:10px}
+td{padding:10px;text-align:center;border-bottom:1px solid #ddd}
