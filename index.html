@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ADXL345 Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<h1>Cloud-Based Air Compressor Monitoring</h1>
+
+<div id="status" class="status">Connecting...</div>
+
+<div class="cards">
+<div class="card"><h2>X Axis</h2><p id="ax">0.000</p></div>
+<div class="card"><h2>Y Axis</h2><p id="ay">0.000</p></div>
+<div class="card"><h2>Z Axis</h2><p id="az">0.000</p></div>
+</div>
+
+<div class="graph"><canvas id="chart"></canvas></div>
+
+<table>
+<thead><tr><th>Time (IST)</th><th>X</th><th>Y</th><th>Z</th></tr></thead>
+<tbody id="tableBody"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
