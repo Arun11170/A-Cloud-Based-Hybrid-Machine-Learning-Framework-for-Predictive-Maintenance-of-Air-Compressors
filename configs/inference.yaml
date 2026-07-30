@@ -1,0 +1,9 @@
+# ================================================
+# AirCompressorAI Inference Configuration (YAML)
+# ================================================
+
+warning_threshold: 0.50
+critical_threshold: 0.75
+fetch_interval_seconds: 5
+api_host: "0.0.0.0"
+api_port: 8000

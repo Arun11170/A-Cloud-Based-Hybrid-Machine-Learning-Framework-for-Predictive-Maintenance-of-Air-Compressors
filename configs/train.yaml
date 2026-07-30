@@ -1,0 +1,32 @@
+# ================================================
+# AirCompressorAI Training Configuration (YAML)
+# ================================================
+
+window_size: 50
+stride: 10
+batch_size: 32
+epochs: 50
+learning_rate: 0.001
+scaler_type: "standard"
+device: "cpu"
+random_seed: 42
+rolling_window_size: 10
+
+# EILOF Configuration
+eilof_k: 20
+eilof_threshold: 95.0
+
+# MtsCID Model & Training Configuration
+mtscid_d_model: 9
+mtscid_peak_lr: 0.002
+mtscid_end_lr: 0.00005
+mtscid_weight_decay: 0.00005
+mtscid_warmup_epoch: 0
+mtscid_patience: 10
+mtscid_alpha: 1.0
+mtscid_temperature: 0.1
+mtscid_contamination: 0.05
+
+# Hybrid Fusion Paradigm Weights
+fusion_eilof_weight: 0.5
+fusion_mtscid_weight: 0.5

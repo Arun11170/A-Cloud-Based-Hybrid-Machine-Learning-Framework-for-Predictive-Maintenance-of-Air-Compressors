@@ -1,0 +1,43 @@
+# Environments & Caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Application Logs
+logs/*
+!logs/.gitkeep
+
+# Data Repositories
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/temp/*
+!data/temp/.gitkeep
+
+# Model Artifacts
+models/*
+!models/.gitkeep
+
+# Testing / PyTest
+.pytest_cache/
+.coverage
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+
+# Additional ignores from audit
+node_modules/
+dist/
+.pio/
+*.log
+.env.*
+*.db
+*.sqlite
+coverage/
+*.egg-info/

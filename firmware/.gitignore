@@ -1,0 +1,17 @@
+# ================================================================
+# AirCompressorAI ESP32 Firmware — .gitignore
+# ================================================================
+
+# PlatformIO build artefacts
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# VSCode / CLion project metadata (optional — remove if you version-control these)
+.vscode/
+.idea/
+
+# ----------------------------------------------------------------
+# CRITICAL: secrets file — never commit real credentials
+# ----------------------------------------------------------------
+secrets.h
